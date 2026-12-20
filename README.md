@@ -33,7 +33,7 @@ Civil engineer working on transport infrastructure. I’m doing my **M.Tech in T
 
 ![Civil 3D corridor model](images/civil3d-horizontal-alignment.jpg)
 ![Kernel density heat map](images/arcgis-fig2-heatmap.jpg)
-![vissim2-nodes](images/map-road-hierarchy.jpg)
+![vissim2-nodes](images/vissim2-nodes.jpg)
 ![10-minute walking accessibility](images/map-walking-accessibility.jpg)
 
 ## Experience
