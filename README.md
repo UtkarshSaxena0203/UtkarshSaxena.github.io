@@ -37,8 +37,6 @@ Civil engineer working on transport infrastructure. I’m doing my **M.Tech in T
 | **G+14 Building under Earthquake Load** (2025) | Analysis, design and cost estimation of a Lucknow building | STAAD Pro |
 | **G+14 Building under Wind Load** (2024) | Analysis and design of a Lucknow building | STAAD Pro |
 
-![Kernel density heat map](images/arcgis-fig2-heatmap.jpg)
-
 ## Experience
 
 - **Graduate Engineer Trainee, QA**, Kalpataru Projects International Limited (Jul 2025 to Apr 2026): 800 kV HVDC Transmission Line, KPS2 to Nagpur
