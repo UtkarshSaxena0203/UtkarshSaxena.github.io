@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utkarsh Saxena | Civil Engineer</title>
+<meta name="description" content="Portfolio of Utkarsh Saxena, civil engineer and M.Tech scholar in Transportation Systems Engineering at IIT Indore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F8FD; --band:#E6F1FB; --panel:#FFFFFF; --ink:#0B2545; --muted:#4F6179;
+  --line:#0B2545; --soft:#D0E0EE; --accent:#0B63CE; --accent2:#0E9F8E; --mark:#FFC933; --coral:#F2603F;
+  --btn-bg:#0B63CE; --btn-ink:#FFFFFF;
+  --hero1:#D6ECFF; --hero2:#DAF7EC; --hero3:#FFF0BE; --grid:rgba(11,37,69,.07);
+  --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#0A1628; --band:#0E1D35; --panel:#13253F; --ink:#EAF1FA; --muted:#A9BBD0;
+        --line:#7FA6D6; --soft:#27395A; --accent:#63B4FF; --accent2:#3DD6C4; --mark:#FFC933; --coral:#FF8A70;
+        --btn-bg:#63B4FF; --btn-ink:#08203D;
+        --hero1:#102A4C; --hero2:#0E3A3E; --hero3:#2F2A12; --grid:rgba(160,200,255,.08);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.65}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.25rem}
+
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--soft);font-family:var(--sans);font-size:.95rem}
+nav::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--mark),var(--coral))}
+nav .wrap{display:flex;gap:1.4rem;flex-wrap:wrap;padding-top:.75rem;padding-bottom:.75rem}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding-bottom:2px;border-bottom:3px solid transparent}
+nav a:hover{border-bottom-color:var(--mark)}
+
+.hero{padding:3.5rem 0 3.25rem;border-bottom:1px solid var(--soft);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(135deg,var(--hero1),var(--hero2) 55%,var(--hero3));
+  background-size:28px 28px,28px 28px,100% 100%}
+.hero h1{font-family:var(--sans);font-weight:800;font-size:clamp(2.6rem,8vw,5rem);line-height:1.12;letter-spacing:-.02em;margin:0;display:inline;
+  background:linear-gradient(transparent 62%,var(--mark) 62%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .12em}
+.hero p.lead{max-width:34rem;margin:1.4rem 0 2rem;color:var(--muted);font-size:1.2rem}
+.block{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--line);background:var(--panel);font-family:var(--sans);box-shadow:7px 7px 0 var(--accent2)}
+.block div{padding:.7rem .9rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.block div:nth-child(4n){border-right:0}
+.block div:nth-last-child(-n+4){border-bottom:0}
+.block span{display:block;font-size:.78rem;color:var(--muted)}
+.block strong{font-weight:600;font-size:1rem;line-height:1.3;display:block}
+.block .wide{grid-column:span 2}
+.block .mark{background:var(--mark);color:#0B2545}
+.block .mark span{color:#4a3c05}
+@media(max-width:720px){
+  .block{grid-template-columns:1fr 1fr}
+  .block div:nth-child(4n){border-right:1px solid var(--line)}
+  .block div:nth-child(2n){border-right:0}
+  .block div:nth-last-child(-n+4){border-bottom:1px solid var(--line)}
+  .block div:nth-last-child(-n+2){border-bottom:0}
+}
+
+section{padding:2.75rem 0}
+section:nth-of-type(even){background:var(--band)}
+h2{font-family:var(--sans);font-weight:800;font-size:1.85rem;margin:0 0 1.6rem;letter-spacing:-.01em}
+h2::after{content:"";display:block;height:5px;width:3.5rem;margin-top:.45rem;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+h3{font-family:var(--sans);font-weight:600;font-size:1.2rem;margin:0}
+.meta{font-family:var(--sans);font-size:.92rem;color:var(--muted)}
+.about p{max-width:42rem;margin:0 0 1rem}
+
+.entry{display:grid;grid-template-columns:11rem 1fr;gap:.5rem 2rem;padding:1.3rem 1.5rem;margin-bottom:1.1rem;background:var(--panel);border:1px solid var(--soft);border-left:6px solid var(--accent);border-radius:12px;box-shadow:0 2px 12px rgba(11,37,69,.07);transition:transform .2s,box-shadow .2s}
+.entry:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(11,37,69,.13)}
+.entry:nth-of-type(3n+2){border-left-color:var(--accent2)}
+.entry:nth-of-type(3n){border-left-color:var(--coral)}
+.entry ul{margin:.6rem 0 0;padding-left:1.1rem;max-width:44rem}
+.entry li{margin-bottom:.35rem}
+.tag{display:inline-block;font-family:var(--sans);font-size:.85rem;font-weight:600;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);padding:.1rem .7rem;margin:.55rem .4rem 0 0;border-radius:999px}
+@media(max-width:720px){.entry{grid-template-columns:1fr;padding:1.1rem}}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
+.skills>div{background:var(--panel);border:1px solid var(--soft);border-top:5px solid var(--accent);border-radius:12px;padding:1rem 1.25rem}
+.skills>div:nth-child(4n+2){border-top-color:var(--accent2)}
+.skills>div:nth-child(4n+3){border-top-color:var(--mark)}
+.skills>div:nth-child(4n){border-top-color:var(--coral)}
+.skills h3{margin-bottom:.5rem}
+.skills ul{list-style:none;padding:0;margin:0}
+.skills li{padding:.3rem 0;border-bottom:1px dotted var(--soft)}
+
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.98rem;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:.75rem .8rem;border-bottom:1px solid var(--soft)}
+th{font-weight:600;color:var(--muted);background:color-mix(in srgb,var(--accent) 9%,var(--panel))}
+tbody tr:hover{background:color-mix(in srgb,var(--mark) 14%,var(--panel))}
+.scroll{overflow-x:auto}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:.9rem;margin-top:1.1rem}
+.gallery figure{margin:0}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--soft);border-radius:8px;background:var(--panel)}
+.gallery.maps{grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}
+.gallery.maps img{object-fit:contain;background:#fff}
+.gallery figcaption{font-family:var(--sans);font-size:.85rem;color:var(--muted);line-height:1.35;margin-top:.35rem}
+.gallery.cad{grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}
+.gallery.cad img{object-fit:contain;background:#212830}
+.gallery figure.wide{grid-column:1/-1}
+.gallery figure.wide img{aspect-ratio:auto}
+.gallery a:hover img{border-color:var(--accent)}
+
+.dl{font-family:var(--sans);font-size:.95rem;margin:1rem 0 0}
+.dl a{display:inline-block;padding:.45rem 1rem;border:2px solid var(--accent);border-radius:999px;text-decoration:none;font-weight:600}
+.dl a:hover{background:var(--accent);color:var(--btn-ink)}
+.contact a{display:inline-block;font-family:var(--sans);font-size:1.05rem;font-weight:600;background:var(--btn-bg);color:var(--btn-ink);text-decoration:none;padding:.7rem 1.3rem;border-radius:999px;margin:0 .6rem .7rem 0;transition:transform .2s}
+.contact a:hover{transform:translateY(-2px);box-shadow:0 0 0 3px var(--mark)}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--soft);font-family:var(--sans);font-size:.9rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+  <a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Utkarsh Saxena</h1>
+  <p class="lead">Civil engineer working on transport infrastructure and traffic, with earlier experience in structural design and site quality control.</p>
+  <div class="block" role="group" aria-label="Profile summary">
+    <div class="wide"><span>Discipline</span><strong>Civil Engineering, Transportation Systems</strong></div>
+    <div class="wide"><span>Studying</span><strong>M.Tech at IIT Indore</strong></div>
+    <div><span>Last role</span><strong>Graduate Engineer Trainee, QA</strong></div>
+    <div><span>Worked on</span><strong>800 kV HVDC line</strong></div>
+    <div><span>Exams qualified</span><strong>GATE and JEE Main</strong></div>
+    <div class="mark"><span>Open to</span><strong>Transport and infrastructure roles</strong></div>
+  </div>
+</div></header>
+
+<main>
+<section id="about" class="about"><div class="wrap">
+  <h2>About</h2>
+  <p>I’m a civil engineer from Shri G. S. Institute of Technology and Science, Indore, now doing my M.Tech in Transportation Systems Engineering at IIT Indore.</p>
+  <p>Before returning to study, I spent nine months on site with Kalpataru Projects International, checking construction work on an 800 kV HVDC transmission line against drawings and specifications. As an undergraduate I analysed and designed multi-storey buildings for seismic and wind loads in STAAD Pro.</p>
+  <p>Now I work on transport systems: mapping how people move through city neighbourhoods in QGIS, finding road accident blackspots in ArcGIS, designing highway alignments in Civil 3D and simulating junctions in PTV Vissim.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="meta">Jul 2025 to Apr 2026</div>
+    <div>
+      <h3>Graduate Engineer Trainee, Quality Assurance</h3>
+      <div class="meta">Kalpataru Projects International Limited</div>
+      <ul>
+        <li>Supported quality control of construction on the 800 kV HVDC Transmission Line project (KPS2 to Nagpur).</li>
+        <li>Checked site work against approved drawings, specifications and quality standards, and helped maintain inspection records and QA documentation.</li>
+        <li>Worked with site execution teams to identify non-conformities and follow up on corrective actions.</li>
+      </ul>
+      <div class="gallery">
+        <figure><a href="images/kpil-foundation-check.jpg" target="_blank" rel="noopener"><img src="images/kpil-foundation-check.jpg" alt="Checking a tower foundation excavation, Sep 2025" loading="lazy"></a><figcaption>Checking a tower foundation excavation, Sep 2025</figcaption></figure>
+        <figure><a href="images/kpil-ph-test.jpg" target="_blank" rel="noopener"><img src="images/kpil-ph-test.jpg" alt="Testing the pH of water, Sep 2025" loading="lazy"></a><figcaption>Testing the pH of water, Sep 2025</figcaption></figure>
+        <figure><a href="images/kpil-silt-test.jpg" target="_blank" rel="noopener"><img src="images/kpil-silt-test.jpg" alt="Silt content test, Sep 2025" loading="lazy"></a><figcaption>Silt content test, Sep 2025</figcaption></figure>
+        <figure><a href="images/kpil-material-check.jpg" target="_blank" rel="noopener"><img src="images/kpil-material-check.jpg" alt="Checking material stockpile at Mathela, Mar 2026" loading="lazy"></a><figcaption>Checking material stockpile at Mathela, Mar 2026</figcaption></figure>
+        <figure><a href="images/kpil-surveying.jpg" target="_blank" rel="noopener"><img src="images/kpil-surveying.jpg" alt="Surveying with a total station" loading="lazy"></a><figcaption>Surveying with a total station</figcaption></figure>
+        <figure><a href="images/kpil-site-session.jpg" target="_blank" rel="noopener"><img src="images/kpil-site-session.jpg" alt="Session with the work crew at Paldha Buzurg, Jan 2026" loading="lazy"></a><figcaption>Session with the work crew at Paldha Buzurg, Jan 2026</figcaption></figure>
+        <figure><a href="images/kpil-cube-demo.jpg" target="_blank" rel="noopener"><img src="images/kpil-cube-demo.jpg" alt="Showing the crew how to make concrete cubes, Chhanera, Feb 2026" loading="lazy"></a><figcaption>Showing the crew how to make concrete cubes, Chhanera, Feb 2026</figcaption></figure>
+        <figure><a href="images/kpil-quality-training.jpg" target="_blank" rel="noopener"><img src="images/kpil-quality-training.jpg" alt="Quality training for workers" loading="lazy"></a><figcaption>Quality training for workers</figcaption></figure>
+        <figure><a href="images/kpil-recognition.jpg" target="_blank" rel="noopener"><img src="images/kpil-recognition.jpg" alt="Recognised at Quality Month Celebration, Nov 2025" loading="lazy"></a><figcaption>Recognised at Quality Month Celebration, Nov 2025</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">May to Jul 2024</div>
+    <div>
+      <h3>Summer Trainee, Indore Metro Project</h3>
+      <div class="meta">Madhya Pradesh Metro Rail Corporation Limited (MPMRCL)</div>
+      <ul>
+        <li>Learned the construction process and components of metro rail infrastructure, including foundation design and structural analysis.</li>
+        <li>Studied estimation and costing, and prepared bar bending schedules during site training.</li>
+      </ul>
+      <div class="gallery">
+        <figure><a href="images/mpmrcl-segment.jpg" target="_blank" rel="noopener"><img src="images/mpmrcl-segment.jpg" alt="Inspecting a precast box girder segment, Jun 2024" loading="lazy"></a><figcaption>Inspecting a precast box girder segment, Jun 2024</figcaption></figure>
+        <figure><a href="images/mpmrcl-depot.jpg" target="_blank" rel="noopener"><img src="images/mpmrcl-depot.jpg" alt="At the Indore Metro depot, Jul 2024" loading="lazy"></a><figcaption>At the Indore Metro depot, Jul 2024</figcaption></figure>
+        <figure><a href="images/mpmrcl-office.jpg" target="_blank" rel="noopener"><img src="images/mpmrcl-office.jpg" alt="At the MPMRCL office, Jul 2024" loading="lazy"></a><figcaption>At the MPMRCL office, Jul 2024</figcaption></figure>
+        <figure><a href="images/mpmrcl-drawings.jpg" target="_blank" rel="noopener"><img src="images/mpmrcl-drawings.jpg" alt="Studying structural drawings, May 2024" loading="lazy"></a><figcaption>Studying structural drawings, May 2024</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">Jun 2023</div>
+    <div>
+      <h3>Summer Trainee, Flexible Pavement Construction</h3>
+      <div class="meta">Prakash Asphaltings and Toll Highways (India) Ltd.</div>
+      <ul>
+        <li>Studied material testing and construction practices for flexible pavement, and practised reading construction drawings.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="entry">
+    <div class="meta">Dec 2026<br>Group project of four, Geometric Design of Roads, IIT Indore</div>
+    <div>
+      <h3>Geometric Design of a Four-Lane Divided Highway between Indore and Ujjain in Civil 3D</h3>
+      <ul>
+        <li>Designed a 5.8 km four-lane divided highway alignment with a raised median, from horizontal and vertical alignment to a full corridor model.</li>
+        <li>Starting from a set of given N, E, Z survey points, I built the terrain surface, then added 15 horizontal curves, a finished-grade profile, superelevation and an assembly of four 3.5 m lanes with a 1.2 m raised median.</li>
+        <li>Checked the design against IRC standards: 80 km/h design speed, a minimum radius of 237 m, 5% superelevation, grades within ±3% and a vertical curve K value of 12.</li>
+      </ul>
+      <span class="tag">Civil 3D</span><span class="tag">Horizontal alignment</span><span class="tag">Vertical alignment</span><span class="tag">Corridor modelling</span><span class="tag">IRC standards</span>
+      <p class="dl"><a href="projects/civil3d-indore-ujjain-highway-design.zip" download>Download the Civil 3D drawing (.zip of .dwg)</a></p>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">Nov 2026<br>Semester project, IIT Indore</div>
+    <div>
+      <h3>Identification of Road Accident Blackspots Using Cluster, Heat Map and Corridor Analysis in ArcGIS (IRC:131-2022)</h3>
+      <ul>
+        <li>Plotted a synthetic three-year crash dataset on a 12 km road corridor and cut the road into 24 sections of 500 m.</li>
+        <li>Combined density-based clustering, kernel density heat mapping and a severity score per section to find blackspots against the IRC:131-2022 criteria of 5 serious or fatal crashes, or 10 deaths, in 3 years.</li>
+        <li>Found five first-order blackspots and one second-order blackspot. The worst section recorded 16 deaths and 16 serious injuries.</li>
+      </ul>
+      <span class="tag">ArcGIS Pro</span><span class="tag">Kernel density</span><span class="tag">Density-based clustering</span><span class="tag">IRC:131-2022</span>
+      <div class="gallery maps">
+        <figure><a href="images/arcgis-fig1-interface.jpg" target="_blank" rel="noopener"><img src="images/arcgis-fig1-interface.jpg" alt="Fig 1. ArcGIS Pro with the crash points on the road and the 500 m section table (synthetic data)" loading="lazy"></a><figcaption>Fig 1. ArcGIS Pro with the crash points on the road and the 500 m section table (synthetic data)</figcaption></figure>
+        <figure><a href="images/arcgis-fig2-heatmap.jpg" target="_blank" rel="noopener"><img src="images/arcgis-fig2-heatmap.jpg" alt="Fig 2. Kernel density heat map: five high-density crash locations along the corridor" loading="lazy"></a><figcaption>Fig 2. Kernel density heat map: five high-density crash locations along the corridor</figcaption></figure>
+        <figure><a href="images/arcgis-fig3-clusters.jpg" target="_blank" rel="noopener"><img src="images/arcgis-fig3-clusters.jpg" alt="Fig 3. Density-based clusters, with isolated crashes marked as noise" loading="lazy"></a><figcaption>Fig 3. Density-based clusters, with isolated crashes marked as noise</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">2026<br>Individual project, Computational Traffic Studio, IIT Indore</div>
+    <div>
+      <h3>Traffic Simulation and Signal Performance Evaluation of LIG Square, Indore (PTV Vissim)</h3>
+      <ul>
+        <li>Built a microscopic traffic simulation of LIG Square, a four-arm signalised junction on AB Road, drawing links and connectors over satellite imagery.</li>
+        <li>Set up mixed traffic of five vehicle classes at 2,600 veh/h, desired and reduced speeds, and a four-phase fixed-time signal plan with a 136 s cycle.</li>
+        <li>Ran five 3,600 s simulations with a 600 s warm-up. The junction averaged 37.1 s delay per vehicle (LOS D). The south approach was LOS C and the other three were LOS D, with the east approach worst at 40.8 s delay and a 59.4 m maximum queue.</li>
+        <li>Traffic volumes and signal timings were assumed, so the results show how the model behaves rather than the real junction.</li>
+      </ul>
+      <span class="tag">PTV Vissim</span><span class="tag">Signal timing</span><span class="tag">Level of service</span><span class="tag">Microsimulation</span>
+      <p class="dl"><a href="projects/vissim-lig-square-indore.inpx" download>Download the PTV Vissim model (.inpx)</a></p>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">2026<br>Individual project, Computational Traffic Studio, IIT Indore</div>
+    <div>
+      <h3>Dynamic Assignment Model of a Signalised Intersection with Curved Slip Roads (PTV Vissim)</h3>
+      <ul>
+        <li>Built a Vissim model of a signalised intersection with curved slip roads at 30.0683° N, 94.1291° W, working through each modelling step from links and connectors to desired and reduced speeds, signal heads, stop signs, parking lots as trip origins and destinations, and evaluation nodes.</li>
+        <li>Programmed a fixed-time signal controller with a 120 s cycle and four phases, and defined demand with dynamic assignment: four zones, 16 origin–destination pairs and four 15-minute matrices covering one hour.</li>
+        <li>Ran ten one-hour simulations. On average, vehicles were delayed 50.1 s and made 1.17 stops, travelling at about 9 km/h, which shows a heavily congested junction.</li>
+      </ul>
+      <span class="tag">PTV Vissim</span><span class="tag">Dynamic assignment</span><span class="tag">Signal control</span><span class="tag">Origin–destination matrices</span>
+      <p class="dl"><a href="projects/vissim-signalised-intersection-slip-roads.inpx" download>Download the PTV Vissim model (.inpx)</a></p>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">Aug to Nov 2026<br>Group project of four, Transportation Planning, IIT Indore</div>
+    <div>
+      <h3>Street-Network Structure and Walking Accessibility of Indore’s Rajwada–Sarafa Core (QGIS)</h3>
+      <ul>
+        <li>Led the GIS processing and mapping for a study of how the street network of Indore’s old central core shapes walking access to everyday opportunities.</li>
+        <li>Mapped roads and 196 education, health and daily-needs places from OpenStreetMap with QuickOSM, built a 3 × 3 grid of 500 m cells, and ran 10-minute walking isochrones from three origins with ORS Tools.</li>
+        <li>Found a road density of 29.0 km/km² with 71.5% local-access streets, and an opportunity density of 87.1 points/km², peaking at 200 points/km² in the centre cell.</li>
+        <li>The three origins reach similar areas (about 1.5 km²), but the central origin reaches 161 opportunities in 10 minutes against 88 and 86. Across the three neighbourhoods studied, the core averages about 112 opportunities, against 8 in the developing periphery and about 13 in the outskirts.</li>
+      </ul>
+      <span class="tag">QGIS</span><span class="tag">QuickOSM</span><span class="tag">ORS Tools isochrones</span><span class="tag">Accessibility analysis</span>
+      <p class="dl"><a href="projects/qgis-rajwada-sarafa-accessibility.qgz" download>Download the QGIS project (.qgz)</a></p>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">Jan to May 2025<br>Major project</div>
+    <div>
+      <h3>Analysis, Design and Estimation of a G+14 Building under Earthquake Load</h3>
+      <ul>
+        <li>Analysed and designed a G+14 building in Lucknow for seismic loading.</li>
+        <li>Prepared the project cost estimate.</li>
+      </ul>
+      <span class="tag">STAAD Pro</span><span class="tag">Seismic design</span><span class="tag">Estimation</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">Apr to Nov 2024<br>Minor project</div>
+    <div>
+      <h3>Analysis and Design of a G+14 Building under Wind Load</h3>
+      <ul>
+        <li>Analysed and designed a G+14 building in Lucknow for wind loading.</li>
+      </ul>
+      <span class="tag">STAAD Pro</span><span class="tag">Wind load</span>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Design and drafting</h3><ul><li>AutoCAD 2D and 3D</li><li>Civil 3D</li><li>Revit</li><li>STAAD Pro</li></ul></div>
+    <div><h3>Spatial analysis</h3><ul><li>ArcGIS Pro</li><li>QGIS</li></ul></div>
+    <div><h3>Traffic simulation</h3><ul><li>PTV Vissim</li></ul></div>
+    <div><h3>Site and office</h3><ul><li>Quality assurance and inspection records</li><li>Estimation and costing</li><li>Bar bending schedules</li><li>MS Excel, Word and PowerPoint</li></ul></div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Level</th><th>Institute</th><th>Score</th><th>Year</th></tr></thead>
+    <tbody>
+      <tr><td>M.Tech, Transportation Systems Engineering</td><td>Indian Institute of Technology, Indore</td><td>In progress</td><td>2026 to present</td></tr>
+      <tr><td>B.Tech, Civil Engineering</td><td>Shri G. S. Institute of Technology and Science, Indore (RGPV, Bhopal)</td><td>7.23 CGPA (72.3%)</td><td>2025</td></tr>
+      <tr><td>Senior Secondary</td><td>CBSE</td><td>83%</td><td>2020</td></tr>
+      <tr><td>Secondary</td><td>CBSE</td><td>75.4%</td><td>2018</td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta" style="margin-top:1.25rem">Exams qualified: <span class="tag">Graduate Aptitude Test in Engineering (GATE)</span><span class="tag">JEE Main</span></p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <a href="mailto:utkarshsaxena0209@gmail.com">utkarshsaxena0209@gmail.com</a>
+  <a href="mailto:mt2602104023@iiti.ac.in">mt2602104023@iiti.ac.in</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Utkarsh Saxena. Indore, India.</div></footer>
+</body>
+</html>
